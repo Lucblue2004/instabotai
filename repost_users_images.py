@@ -16,6 +16,7 @@ parser.add_argument('-u', type=str, help="username")
 parser.add_argument('-p', type=str, help="password")
 parser.add_argument('-proxy', type=str, help="proxy")
 parser.add_argument('-user', type=str, help="user")
+parser.add_argument('-caption', type=str, help="caption")
 parser.add_argument('-sleep', type=int, help="sleep")
 
 
@@ -37,4 +38,4 @@ ai.Bots.user_login(args.u, args.p)
 #ai.Bots.like_hashtags("model", 45)
 #ai.Bots.like_following(user, args.sleep)
 #ai.Bots.like_followers("japanheaven", 40)
-ai.Bots.repost_users_images("japanheaven, timferris, ariana, sjaaybee", "#models", 40)
+ai.Bots.repost_users_images(args.user, args.caption, args.sleep)
